@@ -46,8 +46,8 @@ const faqSchema = {
     table { width:100%; border-collapse:collapse; margin-top:8px; min-width:540px; }
     th, td { text-align:left; padding:12px 10px; border-bottom:1px solid var(--border); font-size:0.95rem; }
     th { color:var(--muted); font-weight:600; }
-    .cta-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; margin:22px 0 8px; }
-    .btn { display:block; text-align:center; padding:14px 16px; border-radius:10px; font-weight:700; text-decoration:none; font-size:0.94rem; }
+    .cta-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:12px; margin:22px 0 8px; }
+    .btn { display:flex; align-items:center; justify-content:center; text-align:center; padding:14px 16px; border-radius:10px; font-weight:700; text-decoration:none; font-size:0.94rem; }
     .btn-primary { background:var(--green); color:#052e16; }
     .btn-amber { background:var(--accent); color:#1c1917; }
     .btn-secondary { background:#1e293b; color:var(--text); border:1px solid #334155; }
@@ -104,13 +104,13 @@ const faqSchema = {
         Check {item.battery_group} Battery Options on Amazon →
       </a>
       <a class="btn btn-amber" href={jumpUrl} target="_blank" rel="nofollow sponsored noopener">
-        Check Emergency Lithium Jump Starters →
+        Check Emergency Lithium Jump Starters on Amazon →
       </a>
       <a class="btn btn-secondary" href={wiperUrl} target="_blank" rel="nofollow sponsored noopener">
-        Check {item.wipers} Wiper Blades →
+        Check {item.wipers} Wiper Blades on Amazon →
       </a>
       <a class="btn btn-secondary" href={filterUrl} target="_blank" rel="nofollow sponsored noopener">
-        Check Cabin & Engine Air Filters →
+        Check Cabin & Engine Air Filters on Amazon →
       </a>
     </div>
     <p class="link-note">Paid affiliate links — as an Amazon Associate, AutoMatrix earns from qualifying purchases.</p>
