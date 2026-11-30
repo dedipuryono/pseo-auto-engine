@@ -12,7 +12,10 @@ const batUrl = `https://www.amazon.com/s?k=${encodeURIComponent(item.battery_que
 const jumpUrl = `https://www.amazon.com/s?k=${encodeURIComponent('NOCO Boost lithium jump starter ' + item.full_name)}&tag=${AMAZON_TAG}`;
 const wiperUrl = `https://www.amazon.com/s?k=${encodeURIComponent(item.years + ' ' + item.full_name + ' windshield wiper blades set')}&tag=${AMAZON_TAG}`;
 const filterUrl = `https://www.amazon.com/s?k=${encodeURIComponent(item.years + ' ' + item.full_name + ' cabin and engine air filter')}&tag=${AMAZON_TAG}`;
+
 const related = catalog.filter((c) => c.make === item.make && c.slug !== item.slug).slice(0, 4);
+const batPrefix = item.battery_group.split('/')[0].split('(')[0].trim();
+const sameBattery = catalog.filter((c) => c.slug !== item.slug && c.make !== item.make && c.battery_group.startsWith(batPrefix)).slice(0, 4);
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -20,75 +23,131 @@ const faqSchema = {
   "mainEntity": [
     {
       "@type": "Question",
-      "name": `What battery size does a ${item.years} ${item.full_name} take?`,
-      "acceptedAnswer": { "@type": "Answer", "text": `The ${item.years} ${item.full_name} uses a BCI ${item.battery_group} battery rated at ${item.cca}.` }
+      "name": `What battery size and type does a ${item.years} ${item.full_name} take?`,
+      "acceptedAnswer": { "@type": "Answer", "text": item.faq_battery }
     },
     {
       "@type": "Question",
-      "name": `What wiper blade sizes fit the ${item.years} ${item.full_name}?`,
-      "acceptedAnswer": { "@type": "Answer", "text": `The ${item.years} ${item.full_name} requires ${item.wipers} windshield wiper blades.` }
+      "name": `Where is the battery located on a ${item.years} ${item.full_name}?`,
+      "acceptedAnswer": { "@type": "Answer", "text": item.faq_location }
+    },
+    {
+      "@type": "Question",
+      "name": `Does a ${item.years} ${item.full_name} require a BMS reset after battery replacement?`,
+      "acceptedAnswer": { "@type": "Answer", "text": item.faq_bms }
+    },
+    {
+      "@type": "Question",
+      "name": `What wiper blade sizes and air filters fit the ${item.years} ${item.full_name}?`,
+      "acceptedAnswer": { "@type": "Answer", "text": item.faq_filters }
     }
   ]
 };
 ---
 <BaseLayout
-  title={`${item.years} ${item.full_name} Battery Size, Wipers & Filter Fitment | AutoMatrix`}
-  description={`Verified replacement fitment guide for the ${item.years} ${item.full_name}: BCI ${item.battery_group} battery (${item.cca}), ${item.wipers} wiper blades, cabin filter ${item.cabin_filter}, and engine filter ${item.engine_filter}.`}
+  title={`${item.years} ${item.full_name} Battery Size, Location, Wipers & Filter Fitment | AutoMatrix`}
+  description={`Verified fitment & DIY guide for the ${item.years} ${item.full_name}: ${item.battery_group} (${item.cca}), battery location, BMS reset rules, ${item.wipers} wiper blades, and ${item.cabin_filter} / ${item.engine_filter} filters.`}
   canonical={`https://auto.godedi.net/${item.slug}/`}
   schema={faqSchema}
 >
   <style>
-    .wrap { max-width:900px; margin:0 auto; padding:28px 20px 20px; }
+    .wrap { max-width:940px; margin:0 auto; padding:28px 20px 20px; }
     .crumb { font-size:0.85rem; color:var(--muted); margin-bottom:12px; }
     .crumb a { color:var(--accent); text-decoration:none; }
-    h1 { font-size:clamp(1.55rem,3vw,2.1rem); margin:0 0 12px; line-height:1.25; }
+    h1 { font-size:clamp(1.55rem,3vw,2.15rem); margin:0 0 12px; line-height:1.25; }
+    .quick-strip { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin:20px 0; }
+    .q-card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:14px; }
+    .q-label { font-size:0.75rem; text-transform:uppercase; letter-spacing:0.04em; color:var(--muted); margin-bottom:4px; }
+    .q-val { font-size:0.95rem; font-weight:700; color:var(--text); }
     .box { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:20px; margin:20px 0; overflow-x:auto; }
-    table { width:100%; border-collapse:collapse; margin-top:8px; min-width:540px; }
-    th, td { text-align:left; padding:12px 10px; border-bottom:1px solid var(--border); font-size:0.95rem; }
+    table { width:100%; border-collapse:collapse; margin-top:8px; min-width:560px; }
+    th, td { text-align:left; padding:12px 10px; border-bottom:1px solid var(--border); font-size:0.94rem; vertical-align:top; }
     th { color:var(--muted); font-weight:600; }
     .cta-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:12px; margin:22px 0 8px; }
-    .btn { display:flex; align-items:center; justify-content:center; text-align:center; padding:14px 16px; border-radius:10px; font-weight:700; text-decoration:none; font-size:0.94rem; }
+    .btn { display:flex; align-items:center; justify-content:center; text-align:center; padding:15px 16px; border-radius:10px; font-weight:700; text-decoration:none; font-size:0.94rem; }
     .btn-primary { background:var(--green); color:#052e16; }
     .btn-amber { background:var(--accent); color:#1c1917; }
     .btn-secondary { background:#1e293b; color:var(--text); border:1px solid #334155; }
     .btn:hover { filter:brightness(1.07); }
-    .link-note { text-align:center; font-size:0.78rem; color:var(--muted); margin:0 0 20px; }
-    .warn { border-left:4px solid var(--accent); background:rgba(245,158,11,0.08); padding:14px 16px; border-radius:8px; margin:20px 0; }
-    .rel-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(195px,1fr)); gap:12px; margin-top:12px; }
+    .link-note { text-align:center; font-size:0.78rem; color:var(--muted); margin:0 0 22px; }
+    .two-col { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:16px; margin:20px 0; }
+    .warn { border-left:4px solid var(--accent); background:rgba(245,158,11,0.08); padding:16px; border-radius:8px; }
+    .diy-box { border-left:4px solid var(--blue); background:rgba(56,189,248,0.08); padding:16px; border-radius:8px; }
+    .faq-item { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:16px 18px; margin-bottom:12px; }
+    .faq-q { font-weight:700; color:var(--text); margin:0 0 6px; font-size:0.98rem; }
+    .faq-a { color:var(--muted); margin:0; font-size:0.92rem; }
+    .rel-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(205px,1fr)); gap:12px; margin-top:12px; }
     .rel-card { background:var(--card); border:1px solid var(--border); padding:14px; border-radius:10px; text-decoration:none; color:var(--text); font-size:0.9rem; }
     .rel-card:hover { border-color:var(--accent); }
   </style>
 
   <div class="wrap">
     <div class="crumb"><a href="/">Home</a> / {item.make} / {item.full_name} ({item.years})</div>
-    <h1>{item.years} {item.full_name} Battery, Wiper & Filter Fitment</h1>
-    <p style="color:#9ca3af;">Complete replacement fitment specifications for the <strong>{item.years} {item.full_name}</strong>, including BCI battery group sizing, Cold Cranking Amps, wiper blade lengths, and OEM air filter cross-references.</p>
+    <h1>{item.years} {item.full_name} Battery Size, Location, Wipers & Filter Fitment</h1>
+    <p style="color:#9ca3af;">Complete replacement fitment and DIY service specifications for the <strong>{item.years} {item.full_name}</strong>, covering BCI battery sizing, physical mounting location, jump-start terminals, wiper blade lengths, and OEM air filter cross-references.</p>
+
+    <div class="quick-strip">
+      <div class="q-card">
+        <div class="q-label">BCI Battery Group</div>
+        <div class="q-val" style="color:#22c55e;">{item.battery_group}</div>
+      </div>
+      <div class="q-card">
+        <div class="q-label">Cold Cranking Rating</div>
+        <div class="q-val">{item.cca}</div>
+      </div>
+      <div class="q-card">
+        <div class="q-label">Wiper Blade Sizes</div>
+        <div class="q-val">{item.wipers}</div>
+      </div>
+      <div class="q-card">
+        <div class="q-label">DIY Difficulty</div>
+        <div class="q-val" style="color:#38bdf8;">{item.diy_difficulty}</div>
+      </div>
+    </div>
 
     <div class="box">
-      <h2 style="margin-top:0;font-size:1.15rem;">Verified Maintenance Fitment Table</h2>
+      <h2 style="margin-top:0;font-size:1.15rem;">Complete Maintenance & Hardware Fitment Matrix</h2>
       <table>
         <thead>
           <tr>
-            <th>Component</th>
-            <th>Verified Fitment / Part Code</th>
-            <th>Technical Requirement</th>
+            <th>System / Component</th>
+            <th>Verified Specification / Part Code</th>
+            <th>Technical & Installation Requirement</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td><strong>12V Starting / Auxiliary Battery</strong></td>
             <td style="color:#22c55e;font-weight:700;">{item.battery_group}</td>
-            <td>{item.cca}</td>
+            <td>{item.battery_chemistry}</td>
+          </tr>
+          <tr>
+            <td><strong>Cold Cranking Amps (CCA)</strong></td>
+            <td><strong>{item.cca}</strong></td>
+            <td>Minimum cold-weather cranking output at 0°F (-18°C)</td>
+          </tr>
+          <tr>
+            <td><strong>Physical Battery Location</strong></td>
+            <td><strong>{item.battery_location}</strong></td>
+            <td>Verify hold-down clamp & vent tube fitment</td>
+          </tr>
+          <tr>
+            <td><strong>Emergency Jump-Start Access</strong></td>
+            <td colspan="2">{item.jump_start_points}</td>
+          </tr>
+          <tr>
+            <td><strong>BMS / OBD-II Registration</strong></td>
+            <td colspan="2"><strong>{item.bms_reset_required}</strong></td>
           </tr>
           <tr>
             <td><strong>Windshield Wiper Blades</strong></td>
             <td><strong>{item.wipers}</strong></td>
-            <td>All-Season Beam / Winter Frame</td>
+            <td>{item.wiper_connector}</td>
           </tr>
           <tr>
             <td><strong>Cabin Air Filter</strong></td>
             <td><strong>{item.cabin_filter}</strong></td>
-            <td>Replace every 12,000–15,000 miles</td>
+            <td>Replace every 12,000–15,000 miles (or annually)</td>
           </tr>
           <tr>
             <td><strong>Engine Air Filter</strong></td>
@@ -115,10 +174,36 @@ const faqSchema = {
     </div>
     <p class="link-note">Paid affiliate links — as an Amazon Associate, AutoMatrix earns from qualifying purchases.</p>
 
-    <div class="warn">
-      <strong>Installation & Cold-Weather Technical Advisory:</strong><br />
-      {item.advisory}
+    <div class="two-col">
+      <div class="warn">
+        <strong>Model-Specific Technical Advisory:</strong><br />
+        <span style="font-size:0.93rem;">{item.advisory}</span>
+      </div>
+      <div class="diy-box">
+        <strong>DIY Replacement Toolkit ({item.diy_difficulty}):</strong><br />
+        <span style="font-size:0.93rem;">Recommended tools: {item.tools_needed}. Always disconnect the negative (-) terminal first and reconnect it last.</span>
+      </div>
     </div>
+
+    <section style="margin-top:32px;">
+      <h2 style="font-size:1.15rem;">Frequently Asked Questions — {item.years} {item.full_name}</h2>
+      <div class="faq-item">
+        <p class="faq-q">What battery size and type does a {item.years} {item.full_name} take?</p>
+        <p class="faq-a">{item.faq_battery}</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Where is the battery located on a {item.years} {item.full_name}?</p>
+        <p class="faq-a">{item.faq_location}</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Does a {item.years} {item.full_name} require a BMS reset after battery replacement?</p>
+        <p class="faq-a">{item.faq_bms}</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">What wiper blade sizes and air filters fit the {item.years} {item.full_name}?</p>
+        <p class="faq-a">{item.faq_filters}</p>
+      </div>
+    </section>
 
     {related.length > 0 && (
       <section style="margin-top:32px;">
@@ -128,6 +213,20 @@ const faqSchema = {
             <a class="rel-card" href={`/${r.slug}/`}>
               <strong>{r.years} {r.full_name}</strong><br />
               <span style="color:#9ca3af;font-size:0.82rem;">{r.battery_group} • {r.wipers}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    {sameBattery.length > 0 && (
+      <section style="margin-top:26px;">
+        <h2 style="font-size:1.1rem;">Other Vehicles Using {batPrefix} Batteries</h2>
+        <div class="rel-grid">
+          {sameBattery.map((r) => (
+            <a class="rel-card" href={`/${r.slug}/`}>
+              <strong>{r.years} {r.full_name}</strong><br />
+              <span style="color:#9ca3af;font-size:0.82rem;">{r.cca} • {r.battery_location.split('—')[0].trim()}</span>
             </a>
           ))}
         </div>

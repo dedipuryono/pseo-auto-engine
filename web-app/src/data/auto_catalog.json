@@ -11,7 +11,18 @@
     "cabin_filter": "CF12150 / FP79",
     "engine_filter": "FA1883 / CA10262",
     "advisory": "Auto Start-Stop trims strictly require an AGM battery; reset Battery Management System (BMS) after replacement.",
-    "battery_query": "BCI Group 48 (H6) AGM car battery 2015-2020 Ford F-150"
+    "battery_query": "BCI Group 48 (H6) AGM car battery 2015-2020 Ford F-150",
+    "battery_chemistry": "AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2015-2020 Ford F-150 uses a BCI Group 48 (H6) / Group 94R (H7) AGM battery rated at 760 - 800 CCA AGM. AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics.",
+    "faq_location": "On the 2015-2020 Ford F-150, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2015-2020 Ford F-150: Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn).",
+    "faq_filters": "The 2015-2020 Ford F-150 takes 22\" Driver / 22\" Passenger windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF12150 / FP79, and engine air filter FA1883 / CA10262."
   },
   {
     "slug": "2021-2026-ford-f-150-battery-wiper-filter-size",
@@ -25,7 +36,18 @@
     "cabin_filter": "CF12772 / FP92",
     "engine_filter": "FA1883 / CA10262",
     "advisory": "PowerBoost Hybrid and V8 trims often use Group 94R (H7) AGM; perform BMS reset after installing a fresh battery.",
-    "battery_query": "BCI Group 48 (H6) AGM car battery 2021-2026 Ford F-150"
+    "battery_query": "BCI Group 48 (H6) AGM car battery 2021-2026 Ford F-150",
+    "battery_chemistry": "AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn)",
+    "wiper_connector": "Pinch Tab / Top-Lock Push Button Adapter",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2021-2026 Ford F-150 uses a BCI Group 48 (H6) / Group 94R (H7) AGM battery rated at 760 - 850 CCA AGM. AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics.",
+    "faq_location": "On the 2021-2026 Ford F-150, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2021-2026 Ford F-150: Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn).",
+    "faq_filters": "The 2021-2026 Ford F-150 takes 22\" Driver / 22\" Passenger windshield wiper blades (Pinch Tab / Top-Lock Push Button Adapter), cabin air filter CF12772 / FP92, and engine air filter FA1883 / CA10262."
   },
   {
     "slug": "2020-2026-ford-escape-battery-wiper-filter-size",
@@ -39,7 +61,18 @@
     "cabin_filter": "CF12772",
     "engine_filter": "CA12776",
     "advisory": "Uses reverse-terminal European H6 AGM footprint; verify pinch-tab wiper connector compatibility.",
-    "battery_query": "BCI Group 48 (H6) AGM AGM car battery 2020-2026 Ford Escape"
+    "battery_query": "BCI Group 48 (H6) AGM AGM car battery 2020-2026 Ford Escape",
+    "battery_chemistry": "AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn)",
+    "wiper_connector": "Pinch Tab / Top-Lock Push Button Adapter",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2020-2026 Ford Escape uses a BCI Group 48 (H6) AGM battery rated at 760 CCA AGM. AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics.",
+    "faq_location": "On the 2020-2026 Ford Escape, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2020-2026 Ford Escape: Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn).",
+    "faq_filters": "The 2020-2026 Ford Escape takes 24\" Driver / 20\" Passenger / 11\" Rear windshield wiper blades (Pinch Tab / Top-Lock Push Button Adapter), cabin air filter CF12772, and engine air filter CA12776."
   },
   {
     "slug": "2020-2026-ford-explorer-battery-wiper-filter-size",
@@ -53,7 +86,18 @@
     "cabin_filter": "CF12772",
     "engine_filter": "CA12777",
     "advisory": "AGM battery is mandatory for factory Auto Start-Stop; reset BMS via headlight/brake sequence.",
-    "battery_query": "BCI Group 48 (H6) AGM AGM car battery 2020-2026 Ford Explorer"
+    "battery_query": "BCI Group 48 (H6) AGM AGM car battery 2020-2026 Ford Explorer",
+    "battery_chemistry": "AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn)",
+    "wiper_connector": "Pinch Tab / Top-Lock Push Button Adapter",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2020-2026 Ford Explorer uses a BCI Group 48 (H6) AGM battery rated at 760 CCA AGM. AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics.",
+    "faq_location": "On the 2020-2026 Ford Explorer, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2020-2026 Ford Explorer: Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn).",
+    "faq_filters": "The 2020-2026 Ford Explorer takes 24\" Driver / 21\" Passenger / 11\" Rear windshield wiper blades (Pinch Tab / Top-Lock Push Button Adapter), cabin air filter CF12772, and engine air filter CA12777."
   },
   {
     "slug": "2021-2026-ford-bronco-sport-battery-wiper-filter-size",
@@ -67,7 +111,18 @@
     "cabin_filter": "CF12772",
     "engine_filter": "CA12776",
     "advisory": "Cold northern winters drop standard flooded voltage below Start-Stop thresholds\u2014stick to AGM replacements.",
-    "battery_query": "BCI Group 48 (H6) AGM AGM car battery 2021-2026 Ford Bronco Sport"
+    "battery_query": "BCI Group 48 (H6) AGM AGM car battery 2021-2026 Ford Bronco Sport",
+    "battery_chemistry": "AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn)",
+    "wiper_connector": "Pinch Tab / Top-Lock Push Button Adapter",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2021-2026 Ford Bronco Sport uses a BCI Group 48 (H6) AGM battery rated at 760 CCA AGM. AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics.",
+    "faq_location": "On the 2021-2026 Ford Bronco Sport, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2021-2026 Ford Bronco Sport: Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn).",
+    "faq_filters": "The 2021-2026 Ford Bronco Sport takes 24\" Driver / 20\" Passenger / 11\" Rear windshield wiper blades (Pinch Tab / Top-Lock Push Button Adapter), cabin air filter CF12772, and engine air filter CA12776."
   },
   {
     "slug": "2022-2026-ford-maverick-battery-wiper-filter-size",
@@ -81,7 +136,18 @@
     "cabin_filter": "CF12772",
     "engine_filter": "CA12776",
     "advisory": "Hybrid 12V battery sits under the rear passenger bench; EcoBoost models mount H6 AGM under the hood.",
-    "battery_query": "BCI Group 48 (H6) AGM (EcoBoost) AGM car battery 2022-2026 Ford Maverick"
+    "battery_query": "BCI Group 48 (H6) AGM (EcoBoost) AGM car battery 2022-2026 Ford Maverick",
+    "battery_chemistry": "AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics",
+    "battery_location": "Interior Cabin \u2014 Under Rear Passenger Seat Bench",
+    "jump_start_points": "Use dedicated under-hood red (+) jump post and unpainted chassis ground lug; avoid jumping directly at cabin/trunk battery.",
+    "bms_reset_required": "Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn)",
+    "wiper_connector": "Pinch Tab / Top-Lock Push Button Adapter",
+    "diy_difficulty": "Moderate (30\u201345 mins)",
+    "tools_needed": "10mm & 13mm Socket Wrench, Torx T25/T30 Driver, Vent Tube Plug, OBD-II Reset Tool",
+    "faq_battery": "The 2022-2026 Ford Maverick uses a BCI Group 48 (H6) AGM (EcoBoost) / Group 140R (Hybrid) battery rated at 760 CCA AGM / 470 CCA Hybrid. AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics.",
+    "faq_location": "On the 2022-2026 Ford Maverick, the battery is mounted in the interior cabin \u2014 under rear passenger seat bench. Use dedicated under-hood red (+) jump post and unpainted chassis ground lug; avoid jumping directly at cabin/trunk battery.",
+    "faq_bms": "BMS status for the 2022-2026 Ford Maverick: Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn).",
+    "faq_filters": "The 2022-2026 Ford Maverick takes 22\" Driver / 21\" Passenger windshield wiper blades (Pinch Tab / Top-Lock Push Button Adapter), cabin air filter CF12772, and engine air filter CA12776."
   },
   {
     "slug": "2014-2018-chevrolet-silverado-1500-battery-wiper-filter-size",
@@ -95,7 +161,18 @@
     "cabin_filter": "CF11809 / 22808781",
     "engine_filter": "A3181C / CA8755A",
     "advisory": "Heavy V8 cold-weather cranking benefits from 800+ CCA AGM; top-mounted fuse distribution block lifts off easily.",
-    "battery_query": "BCI Group 94R (H7) AGM AGM car battery 2014-2018 Chevrolet Silverado 1500"
+    "battery_query": "BCI Group 94R (H7) AGM AGM car battery 2014-2018 Chevrolet Silverado 1500",
+    "battery_chemistry": "AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2014-2018 Chevrolet Silverado 1500 uses a BCI Group 94R (H7) AGM battery rated at 800 CCA AGM. AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics.",
+    "faq_location": "On the 2014-2018 Chevrolet Silverado 1500, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2014-2018 Chevrolet Silverado 1500: Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn).",
+    "faq_filters": "The 2014-2018 Chevrolet Silverado 1500 takes 22\" Driver / 22\" Passenger windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF11809 / 22808781, and engine air filter A3181C / CA8755A."
   },
   {
     "slug": "2019-2026-chevrolet-silverado-1500-battery-wiper-filter-size",
@@ -109,7 +186,18 @@
     "cabin_filter": "CF11966 / 13508023",
     "engine_filter": "A3244C / CA12404",
     "advisory": "3.0L Duramax diesel trims may specify Group 49 (H8) 900 CCA AGM\u2014check tray length before ordering.",
-    "battery_query": "BCI Group 94R (H7) AGM AGM car battery 2019-2026 Chevrolet Silverado 1500"
+    "battery_query": "BCI Group 94R (H7) AGM AGM car battery 2019-2026 Chevrolet Silverado 1500",
+    "battery_chemistry": "AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2019-2026 Chevrolet Silverado 1500 uses a BCI Group 94R (H7) AGM battery rated at 800 CCA AGM. AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics.",
+    "faq_location": "On the 2019-2026 Chevrolet Silverado 1500, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2019-2026 Chevrolet Silverado 1500: Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn).",
+    "faq_filters": "The 2019-2026 Chevrolet Silverado 1500 takes 22\" Driver / 22\" Passenger windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF11966 / 13508023, and engine air filter A3244C / CA12404."
   },
   {
     "slug": "2018-2024-chevrolet-equinox-battery-wiper-filter-size",
@@ -123,7 +211,18 @@
     "cabin_filter": "CF11966",
     "engine_filter": "CA12260",
     "advisory": "AGM chemistry is required to prevent Auto Start-Stop fault messages.",
-    "battery_query": "BCI Group 48 (H6) AGM AGM car battery 2018-2024 Chevrolet Equinox"
+    "battery_query": "BCI Group 48 (H6) AGM AGM car battery 2018-2024 Chevrolet Equinox",
+    "battery_chemistry": "AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2018-2024 Chevrolet Equinox uses a BCI Group 48 (H6) AGM battery rated at 760 CCA AGM. AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics.",
+    "faq_location": "On the 2018-2024 Chevrolet Equinox, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2018-2024 Chevrolet Equinox: Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn).",
+    "faq_filters": "The 2018-2024 Chevrolet Equinox takes 24\" Driver / 18\" Passenger / 12\" Rear windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF11966, and engine air filter CA12260."
   },
   {
     "slug": "2018-2023-chevrolet-traverse-battery-wiper-filter-size",
@@ -137,7 +236,18 @@
     "cabin_filter": "CF11966",
     "engine_filter": "CA12166",
     "advisory": "3.6L V6 models require 760+ CCA for reliable sub-zero starts.",
-    "battery_query": "BCI Group 48 (H6) AGM AGM car battery 2018-2023 Chevrolet Traverse"
+    "battery_query": "BCI Group 48 (H6) AGM AGM car battery 2018-2023 Chevrolet Traverse",
+    "battery_chemistry": "AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2018-2023 Chevrolet Traverse uses a BCI Group 48 (H6) AGM battery rated at 760 CCA AGM. AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics.",
+    "faq_location": "On the 2018-2023 Chevrolet Traverse, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2018-2023 Chevrolet Traverse: Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn).",
+    "faq_filters": "The 2018-2023 Chevrolet Traverse takes 24\" Driver / 20\" Passenger / 12\" Rear windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF11966, and engine air filter CA12166."
   },
   {
     "slug": "2019-2026-gmc-sierra-1500-battery-wiper-filter-size",
@@ -151,7 +261,18 @@
     "cabin_filter": "CF11966 / 13508023",
     "engine_filter": "A3244C / CA12404",
     "advisory": "Identical electrical platform to Silverado 1500; Group 94R AGM fits all 5.3L and 6.2L V8 trims.",
-    "battery_query": "BCI Group 94R (H7) AGM AGM car battery 2019-2026 GMC Sierra 1500"
+    "battery_query": "BCI Group 94R (H7) AGM AGM car battery 2019-2026 GMC Sierra 1500",
+    "battery_chemistry": "AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2019-2026 GMC Sierra 1500 uses a BCI Group 94R (H7) AGM battery rated at 800 CCA AGM. AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics.",
+    "faq_location": "On the 2019-2026 GMC Sierra 1500, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2019-2026 GMC Sierra 1500: Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn).",
+    "faq_filters": "The 2019-2026 GMC Sierra 1500 takes 22\" Driver / 22\" Passenger windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF11966 / 13508023, and engine air filter A3244C / CA12404."
   },
   {
     "slug": "2019-2026-ram-1500-battery-wiper-filter-size",
@@ -165,7 +286,18 @@
     "cabin_filter": "CF11671 / 68406048AA",
     "engine_filter": "CA12375",
     "advisory": "eTorque mild-hybrid trucks still rely on a standard 12V Group 94R AGM battery for chassis electronics and startup.",
-    "battery_query": "BCI Group 94R (H7) AGM AGM car battery 2019-2026 RAM 1500"
+    "battery_query": "BCI Group 94R (H7) AGM AGM car battery 2019-2026 RAM 1500",
+    "battery_chemistry": "AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2019-2026 RAM 1500 uses a BCI Group 94R (H7) AGM battery rated at 800 CCA AGM. AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics.",
+    "faq_location": "On the 2019-2026 RAM 1500, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2019-2026 RAM 1500: Recommended \u2014 Perform BMS Reset Procedure (or Allow 8-Hour Sleep Relearn).",
+    "faq_filters": "The 2019-2026 RAM 1500 takes 22\" Driver / 22\" Passenger windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF11671 / 68406048AA, and engine air filter CA12375."
   },
   {
     "slug": "2013-2018-toyota-rav4-battery-wiper-filter-size",
@@ -179,7 +311,18 @@
     "cabin_filter": "CF10285",
     "engine_filter": "CA10169",
     "advisory": "Standard J-hook wiper arms make replacement fast; 640+ CCA Group 35 handles severe winter cold.",
-    "battery_query": "BCI Group 35 AGM car battery 2013-2018 Toyota RAV4"
+    "battery_query": "BCI Group 35 AGM car battery 2013-2018 Toyota RAV4",
+    "battery_chemistry": "Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold)",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2013-2018 Toyota RAV4 uses a BCI Group 35 battery rated at 640 CCA. Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold).",
+    "faq_location": "On the 2013-2018 Toyota RAV4, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2013-2018 Toyota RAV4: No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn).",
+    "faq_filters": "The 2013-2018 Toyota RAV4 takes 26\" Driver / 16\" Passenger / 10\" Rear windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF10285, and engine air filter CA10169."
   },
   {
     "slug": "2019-2026-toyota-rav4-battery-wiper-filter-size",
@@ -193,7 +336,18 @@
     "cabin_filter": "CF12157 / 87139-0E040",
     "engine_filter": "CA12377 (Gas) / CA12289 (Hybrid)",
     "advisory": "Gas trims mount Group 47 (H5) under the hood; Hybrid trims house a vented LN1/H4 AGM battery in the right rear trunk.",
-    "battery_query": "BCI Group 47 (H5) AGM car battery 2019-2026 Toyota RAV4"
+    "battery_query": "BCI Group 47 (H5) AGM car battery 2019-2026 Toyota RAV4",
+    "battery_chemistry": "AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics",
+    "battery_location": "Rear Trunk / Cargo Floor Compartment (Vented)",
+    "jump_start_points": "Use dedicated under-hood red (+) jump post and unpainted chassis ground lug; avoid jumping directly at cabin/trunk battery.",
+    "bms_reset_required": "No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Moderate (30\u201345 mins)",
+    "tools_needed": "10mm & 13mm Socket Wrench, Torx T25/T30 Driver, Vent Tube Plug, OBD-II Reset Tool",
+    "faq_battery": "The 2019-2026 Toyota RAV4 uses a BCI Group 47 (H5) / LN1 AGM (Hybrid) battery rated at 570 - 650 CCA. AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics.",
+    "faq_location": "On the 2019-2026 Toyota RAV4, the battery is mounted in the rear trunk / cargo floor compartment (vented). Use dedicated under-hood red (+) jump post and unpainted chassis ground lug; avoid jumping directly at cabin/trunk battery.",
+    "faq_bms": "BMS status for the 2019-2026 Toyota RAV4: No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn).",
+    "faq_filters": "The 2019-2026 Toyota RAV4 takes 26\" Driver / 16\" Passenger / 12\" Rear windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF12157 / 87139-0E040, and engine air filter CA12377 (Gas) / CA12289 (Hybrid)."
   },
   {
     "slug": "2018-2024-toyota-camry-battery-wiper-filter-size",
@@ -207,7 +361,18 @@
     "cabin_filter": "CF12157",
     "engine_filter": "CA12377 (Gas) / CA12289 (Hybrid)",
     "advisory": "V6 XSE trims can also accommodate slightly longer Group 48 (H6) batteries for extra winter reserve capacity.",
-    "battery_query": "BCI Group 47 (H5) AGM car battery 2018-2024 Toyota Camry"
+    "battery_query": "BCI Group 47 (H5) AGM car battery 2018-2024 Toyota Camry",
+    "battery_chemistry": "Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold)",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2018-2024 Toyota Camry uses a BCI Group 47 (H5) battery rated at 570 - 650 CCA. Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold).",
+    "faq_location": "On the 2018-2024 Toyota Camry, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2018-2024 Toyota Camry: No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn).",
+    "faq_filters": "The 2018-2024 Toyota Camry takes 26\" Driver / 20\" Passenger windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF12157, and engine air filter CA12377 (Gas) / CA12289 (Hybrid)."
   },
   {
     "slug": "2020-2026-toyota-corolla-battery-wiper-filter-size",
@@ -221,7 +386,18 @@
     "cabin_filter": "CF12157",
     "engine_filter": "CA11426",
     "advisory": "Compact H4 footprint; ensure hold-down bracket clamps securely onto the bottom base ledge.",
-    "battery_query": "BCI Group 140R (H4) AGM car battery 2020-2026 Toyota Corolla"
+    "battery_query": "BCI Group 140R (H4) AGM car battery 2020-2026 Toyota Corolla",
+    "battery_chemistry": "Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold)",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2020-2026 Toyota Corolla uses a BCI Group 140R (H4) battery rated at 470 - 550 CCA. Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold).",
+    "faq_location": "On the 2020-2026 Toyota Corolla, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2020-2026 Toyota Corolla: No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn).",
+    "faq_filters": "The 2020-2026 Toyota Corolla takes 28\" Driver / 14\" Passenger windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF12157, and engine air filter CA11426."
   },
   {
     "slug": "2016-2023-toyota-tacoma-battery-wiper-filter-size",
@@ -235,7 +411,18 @@
     "cabin_filter": "CF10374",
     "engine_filter": "CA11895",
     "advisory": "Verify positive terminal orientation (24F has positive on right when facing terminals; standard 24 is reversed).",
-    "battery_query": "BCI Group 24F (Group 27F w AGM car battery 2016-2023 Toyota Tacoma"
+    "battery_query": "BCI Group 24F (Group 27F w AGM car battery 2016-2023 Toyota Tacoma",
+    "battery_chemistry": "Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold)",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2016-2023 Toyota Tacoma uses a BCI Group 24F (Group 27F w/ Tow Pkg) battery rated at 700 - 750 CCA. Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold).",
+    "faq_location": "On the 2016-2023 Toyota Tacoma, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2016-2023 Toyota Tacoma: No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn).",
+    "faq_filters": "The 2016-2023 Toyota Tacoma takes 22\" Driver / 20\" Passenger windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF10374, and engine air filter CA11895."
   },
   {
     "slug": "2020-2026-toyota-highlander-battery-wiper-filter-size",
@@ -249,7 +436,18 @@
     "cabin_filter": "CF12157",
     "engine_filter": "CA12289 (Hybrid) / CA12377 (Gas)",
     "advisory": "Hybrid models mount the 12V auxiliary battery in the rear cargo quarter panel with an external vent tube.",
-    "battery_query": "BCI Group 48 (H6) AGM car battery 2020-2026 Toyota Highlander"
+    "battery_query": "BCI Group 48 (H6) AGM car battery 2020-2026 Toyota Highlander",
+    "battery_chemistry": "Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold)",
+    "battery_location": "Rear Trunk / Cargo Floor Compartment (Vented)",
+    "jump_start_points": "Use dedicated under-hood red (+) jump post and unpainted chassis ground lug; avoid jumping directly at cabin/trunk battery.",
+    "bms_reset_required": "No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Moderate (30\u201345 mins)",
+    "tools_needed": "10mm & 13mm Socket Wrench, Torx T25/T30 Driver, Vent Tube Plug, OBD-II Reset Tool",
+    "faq_battery": "The 2020-2026 Toyota Highlander uses a BCI Group 48 (H6) battery rated at 730 CCA. Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold).",
+    "faq_location": "On the 2020-2026 Toyota Highlander, the battery is mounted in the rear trunk / cargo floor compartment (vented). Use dedicated under-hood red (+) jump post and unpainted chassis ground lug; avoid jumping directly at cabin/trunk battery.",
+    "faq_bms": "BMS status for the 2020-2026 Toyota Highlander: No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn).",
+    "faq_filters": "The 2020-2026 Toyota Highlander takes 26\" Driver / 20\" Passenger / 12\" Rear windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF12157, and engine air filter CA12289 (Hybrid) / CA12377 (Gas)."
   },
   {
     "slug": "2010-2024-toyota-4runner-battery-wiper-filter-size",
@@ -263,7 +461,18 @@
     "cabin_filter": "CF10285",
     "engine_filter": "CA10835",
     "advisory": "High-CCA Group 24F AGM is ideal for off-road accessories, winches, and sub-zero overland trips.",
-    "battery_query": "BCI Group 24F AGM car battery 2010-2024 Toyota 4Runner"
+    "battery_query": "BCI Group 24F AGM car battery 2010-2024 Toyota 4Runner",
+    "battery_chemistry": "Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold)",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2010-2024 Toyota 4Runner uses a BCI Group 24F battery rated at 700 - 750 CCA. Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold).",
+    "faq_location": "On the 2010-2024 Toyota 4Runner, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2010-2024 Toyota 4Runner: No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn).",
+    "faq_filters": "The 2010-2024 Toyota 4Runner takes 24\" Driver / 20\" Passenger / 12\" Rear windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF10285, and engine air filter CA10835."
   },
   {
     "slug": "2017-2022-honda-cr-v-battery-wiper-filter-size",
@@ -277,7 +486,18 @@
     "cabin_filter": "CF11182",
     "engine_filter": "CA12050 (1.5T) / CA12051 (2.0L)",
     "advisory": "Group 51R has modest reserve capacity; carrying a compact lithium jump starter is strongly recommended in cold climates.",
-    "battery_query": "BCI Group 51R AGM car battery 2017-2022 Honda CR-V"
+    "battery_query": "BCI Group 51R AGM car battery 2017-2022 Honda CR-V",
+    "battery_chemistry": "Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold)",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2017-2022 Honda CR-V uses a BCI Group 51R battery rated at 500 CCA. Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold).",
+    "faq_location": "On the 2017-2022 Honda CR-V, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2017-2022 Honda CR-V: No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn).",
+    "faq_filters": "The 2017-2022 Honda CR-V takes 26\" Driver / 16\" Passenger / 12\" Rear windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF11182, and engine air filter CA12050 (1.5T) / CA12051 (2.0L)."
   },
   {
     "slug": "2023-2026-honda-cr-v-battery-wiper-filter-size",
@@ -291,7 +511,18 @@
     "cabin_filter": "CF11182",
     "engine_filter": "CA13128 (1.5T)",
     "advisory": "Upgraded from 51R to larger European H5 footprint for stronger cold-weather starting performance.",
-    "battery_query": "BCI Group 47 (H5) AGM car battery 2023-2026 Honda CR-V"
+    "battery_query": "BCI Group 47 (H5) AGM car battery 2023-2026 Honda CR-V",
+    "battery_chemistry": "Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold)",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2023-2026 Honda CR-V uses a BCI Group 47 (H5) battery rated at 550 - 650 CCA. Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold).",
+    "faq_location": "On the 2023-2026 Honda CR-V, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2023-2026 Honda CR-V: No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn).",
+    "faq_filters": "The 2023-2026 Honda CR-V takes 24\" Driver / 19\" Passenger / 12\" Rear windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF11182, and engine air filter CA13128 (1.5T)."
   },
   {
     "slug": "2016-2021-honda-civic-battery-wiper-filter-size",
@@ -305,7 +536,18 @@
     "cabin_filter": "CF11182",
     "engine_filter": "CA12050 (1.5T) / CA12051 (2.0L)",
     "advisory": "Verify 'R' reverse terminal layout (51R) so positive and negative cables reach without stretching.",
-    "battery_query": "BCI Group 51R AGM car battery 2016-2021 Honda Civic"
+    "battery_query": "BCI Group 51R AGM car battery 2016-2021 Honda Civic",
+    "battery_chemistry": "Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold)",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2016-2021 Honda Civic uses a BCI Group 51R battery rated at 500 CCA. Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold).",
+    "faq_location": "On the 2016-2021 Honda Civic, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2016-2021 Honda Civic: No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn).",
+    "faq_filters": "The 2016-2021 Honda Civic takes 26\" Driver / 18\" Passenger windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF11182, and engine air filter CA12050 (1.5T) / CA12051 (2.0L)."
   },
   {
     "slug": "2022-2026-honda-civic-battery-wiper-filter-size",
@@ -319,7 +561,18 @@
     "cabin_filter": "CF11182",
     "engine_filter": "CA12051 (2.0L) / CA13128 (1.5T)",
     "advisory": "11th-generation Civic uses Group 47 (H5); AGM upgrade recommended on Auto Start-Stop trims.",
-    "battery_query": "BCI Group 47 (H5) AGM car battery 2022-2026 Honda Civic"
+    "battery_query": "BCI Group 47 (H5) AGM car battery 2022-2026 Honda Civic",
+    "battery_chemistry": "Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold)",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2022-2026 Honda Civic uses a BCI Group 47 (H5) battery rated at 550 - 650 CCA. Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold).",
+    "faq_location": "On the 2022-2026 Honda Civic, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2022-2026 Honda Civic: No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn).",
+    "faq_filters": "The 2022-2026 Honda Civic takes 24\" Driver / 19\" Passenger windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF11182, and engine air filter CA12051 (2.0L) / CA13128 (1.5T)."
   },
   {
     "slug": "2018-2022-honda-accord-battery-wiper-filter-size",
@@ -333,7 +586,18 @@
     "cabin_filter": "CF11182",
     "engine_filter": "CA12290 (1.5T) / CA12291 (2.0T)",
     "advisory": "1.5T and 2.0T engines use different air filter housings\u2014confirm engine displacement before ordering.",
-    "battery_query": "BCI Group 51R AGM car battery 2018-2022 Honda Accord"
+    "battery_query": "BCI Group 51R AGM car battery 2018-2022 Honda Accord",
+    "battery_chemistry": "Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold)",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2018-2022 Honda Accord uses a BCI Group 51R battery rated at 500 CCA. Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold).",
+    "faq_location": "On the 2018-2022 Honda Accord, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2018-2022 Honda Accord: No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn).",
+    "faq_filters": "The 2018-2022 Honda Accord takes 26\" Driver / 19\" Passenger windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF11182, and engine air filter CA12290 (1.5T) / CA12291 (2.0T)."
   },
   {
     "slug": "2016-2022-honda-pilot-battery-wiper-filter-size",
@@ -347,7 +611,18 @@
     "cabin_filter": "CF10134",
     "engine_filter": "CA12061",
     "advisory": "9-speed Touring/Elite trims with Auto Start-Stop require Group 48 (H6) AGM.",
-    "battery_query": "BCI Group 48 (H6) AGM AGM car battery 2016-2022 Honda Pilot"
+    "battery_query": "BCI Group 48 (H6) AGM AGM car battery 2016-2022 Honda Pilot",
+    "battery_chemistry": "AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2016-2022 Honda Pilot uses a BCI Group 48 (H6) AGM battery rated at 760 CCA AGM. AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics.",
+    "faq_location": "On the 2016-2022 Honda Pilot, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2016-2022 Honda Pilot: No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn).",
+    "faq_filters": "The 2016-2022 Honda Pilot takes 26\" Driver / 24\" Passenger / 14\" Rear windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF10134, and engine air filter CA12061."
   },
   {
     "slug": "2017-2021-tesla-model-3-battery-wiper-filter-size",
@@ -361,7 +636,18 @@
     "cabin_filter": "Dual HEPA/Carbon 2-Pack",
     "engine_filter": "N/A (All-Electric EV)",
     "advisory": "Pre-2022 Model 3 uses a 12V lead-acid/AGM battery under the frunk apron; late 2021+ builds switched to 16V Lithium.",
-    "battery_query": "BCI Group 51R 12V AGM (16V Li-Ion on 2022+) AGM car battery 2017-2021 Tesla Model 3"
+    "battery_query": "BCI Group 51R 12V AGM (16V Li-Ion on 2022+) AGM car battery 2017-2021 Tesla Model 3",
+    "battery_chemistry": "AGM or 16V Lithium-Ion (Check Build Date)",
+    "battery_location": "Front Trunk (Frunk) / Under Cowl Apron",
+    "jump_start_points": "Follow EV manufacturer 12V/16V low-voltage jump-post procedure behind front tow-eye cover.",
+    "bms_reset_required": "No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Moderate (25\u201340 mins)",
+    "tools_needed": "10mm Socket Wrench, Plastic Trim Pry Tool, Torx T20 Driver",
+    "faq_battery": "The 2017-2021 Tesla Model 3 uses a BCI Group 51R 12V AGM (16V Li-Ion on 2022+) battery rated at 450 - 500 CCA Deep-Cycle AGM. AGM or 16V Lithium-Ion (Check Build Date).",
+    "faq_location": "On the 2017-2021 Tesla Model 3, the battery is mounted in the front trunk (frunk) / under cowl apron. Follow EV manufacturer 12V/16V low-voltage jump-post procedure behind front tow-eye cover.",
+    "faq_bms": "BMS status for the 2017-2021 Tesla Model 3: No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn).",
+    "faq_filters": "The 2017-2021 Tesla Model 3 takes 26\" Driver / 19\" Passenger windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter Dual HEPA/Carbon 2-Pack, and engine air filter N/A (All-Electric EV)."
   },
   {
     "slug": "2020-2026-tesla-model-y-battery-wiper-filter-size",
@@ -375,7 +661,18 @@
     "cabin_filter": "Dual HEPA/Carbon 2-Pack",
     "engine_filter": "N/A (All-Electric EV)",
     "advisory": "Cabin air filter replacement requires two stacked filters behind the center console passenger side panel.",
-    "battery_query": "16V Li-Ion (Early 2020-2021: Group 51R 12V) AGM car battery 2020-2026 Tesla Model Y"
+    "battery_query": "16V Li-Ion (Early 2020-2021: Group 51R 12V) AGM car battery 2020-2026 Tesla Model Y",
+    "battery_chemistry": "Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold)",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Follow EV manufacturer 12V/16V low-voltage jump-post procedure behind front tow-eye cover.",
+    "bms_reset_required": "No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Moderate (25\u201340 mins)",
+    "tools_needed": "10mm Socket Wrench, Plastic Trim Pry Tool, Torx T20 Driver",
+    "faq_battery": "The 2020-2026 Tesla Model Y uses a 16V Li-Ion (Early 2020-2021: Group 51R 12V) battery rated at Low-Voltage Chassis Support. Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold).",
+    "faq_location": "On the 2020-2026 Tesla Model Y, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Follow EV manufacturer 12V/16V low-voltage jump-post procedure behind front tow-eye cover.",
+    "faq_bms": "BMS status for the 2020-2026 Tesla Model Y: No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn).",
+    "faq_filters": "The 2020-2026 Tesla Model Y takes 26\" Driver / 20\" Passenger windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter Dual HEPA/Carbon 2-Pack, and engine air filter N/A (All-Electric EV)."
   },
   {
     "slug": "2020-2026-subaru-outback-battery-wiper-filter-size",
@@ -389,7 +686,18 @@
     "cabin_filter": "CF12436",
     "engine_filter": "CA12295",
     "advisory": "Auto Start-Stop models benefit heavily from upgrading to a high-reserve AGM battery.",
-    "battery_query": "BCI Group 25 AGM car battery 2020-2026 Subaru Outback"
+    "battery_query": "BCI Group 25 AGM car battery 2020-2026 Subaru Outback",
+    "battery_chemistry": "AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2020-2026 Subaru Outback uses a BCI Group 25 / Group 48 (H6) AGM battery rated at 640 - 760 CCA. AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics.",
+    "faq_location": "On the 2020-2026 Subaru Outback, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2020-2026 Subaru Outback: No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn).",
+    "faq_filters": "The 2020-2026 Subaru Outback takes 26\" Driver / 18\" Passenger / 16\" Rear windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF12436, and engine air filter CA12295."
   },
   {
     "slug": "2019-2024-subaru-forester-battery-wiper-filter-size",
@@ -403,7 +711,18 @@
     "cabin_filter": "CF12436",
     "engine_filter": "CA12295",
     "advisory": "Subaru Start-Stop systems require EFB or AGM chemistry to avoid premature sulfation.",
-    "battery_query": "BCI Group 35 AGM car battery 2019-2024 Subaru Forester"
+    "battery_query": "BCI Group 35 AGM car battery 2019-2024 Subaru Forester",
+    "battery_chemistry": "AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2019-2024 Subaru Forester uses a BCI Group 35 / Q85 Enhanced Flooded/AGM battery rated at 640+ CCA. AGM (Absorbent Glass Mat) \u2014 Required for Start-Stop / Electronics.",
+    "faq_location": "On the 2019-2024 Subaru Forester, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2019-2024 Subaru Forester: No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn).",
+    "faq_filters": "The 2019-2024 Subaru Forester takes 26\" Driver / 17\" Passenger / 14\" Rear windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF12436, and engine air filter CA12295."
   },
   {
     "slug": "2018-2023-subaru-crosstrek-battery-wiper-filter-size",
@@ -417,6 +736,17 @@
     "cabin_filter": "CF12436",
     "engine_filter": "CA12295",
     "advisory": "Standard Group 35 top-post fitment; upgrade to AGM for cold northern states and Canada.",
-    "battery_query": "BCI Group 35 AGM car battery 2018-2023 Subaru Crosstrek"
+    "battery_query": "BCI Group 35 AGM car battery 2018-2023 Subaru Crosstrek",
+    "battery_chemistry": "Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold)",
+    "battery_location": "Engine Bay \u2014 Front Driver or Passenger Side Tray",
+    "jump_start_points": "Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "bms_reset_required": "No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn)",
+    "wiper_connector": "Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)",
+    "diy_difficulty": "Easy (15\u201320 mins)",
+    "tools_needed": "10mm Wrench/Socket, Battery Terminal Brush, Anti-Corrosion Felt Washers",
+    "faq_battery": "The 2018-2023 Subaru Crosstrek uses a BCI Group 35 battery rated at 640 CCA. Standard Flooded Lead-Acid (AGM Upgrade Recommended for Extreme Cold).",
+    "faq_location": "On the 2018-2023 Subaru Crosstrek, the battery is mounted in the engine bay \u2014 front driver or passenger side tray. Direct access at under-hood battery (+) terminal; attach negative (-) clamp to unpainted engine block ground.",
+    "faq_bms": "BMS status for the 2018-2023 Subaru Crosstrek: No \u2014 Standard Plug-and-Play Installation (Allow 10-Minute Idle Relearn).",
+    "faq_filters": "The 2018-2023 Subaru Crosstrek takes 26\" Driver / 16\" Passenger / 12\" Rear windshield wiper blades (Standard 9x3 / 9x4 J-Hook Arm (Universal Fit)), cabin air filter CF12436, and engine air filter CA12295."
   }
 ]
