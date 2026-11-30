@@ -1,0 +1,86 @@
+---
+interface Props { title: string; description: string; canonical: string; schema?: object; }
+const { title, description, canonical, schema } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="theme-color" content="#0b0f19" />
+  {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
+  <style is:global>
+    :root { --bg:#0b0f19; --card:#111827; --border:#1f2937; --text:#f3f4f6; --muted:#9ca3af; --accent:#f59e0b; --green:#22c55e; --blue:#38bdf8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; display:flex; flex-direction:column; min-height:100vh; }
+    .disclosure-bar { background:#0f172a; border-bottom:1px solid #1e293b; color:#cbd5e1; font-size:0.78rem; text-align:center; padding:7px 14px; }
+    .disclosure-bar a { color:var(--accent); text-decoration:underline; }
+    .site-header { border-bottom:1px solid var(--border); background:rgba(11,15,25,0.92); }
+    .header-inner { max-width:1060px; margin:0 auto; padding:16px 20px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; }
+    .brand { display:inline-flex; align-items:center; gap:9px; color:var(--text); text-decoration:none; font-weight:800; font-size:1.15rem; }
+    .nav-links { display:flex; flex-wrap:wrap; gap:18px; }
+    .nav-links a { color:var(--muted); text-decoration:none; font-size:0.9rem; font-weight:500; }
+    .nav-links a:hover { color:var(--accent); }
+    main { flex:1; }
+    .site-footer { border-top:1px solid var(--border); background:#080b12; margin-top:56px; padding:36px 20px 28px; color:var(--muted); font-size:0.85rem; }
+    .footer-inner { max-width:1060px; margin:0 auto; }
+    .footer-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:24px; padding-bottom:24px; border-bottom:1px solid var(--border); }
+    .footer-title { color:var(--text); font-weight:700; font-size:0.95rem; margin:0 0 10px; }
+    .footer-list { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:8px; }
+    .footer-list a { color:var(--muted); text-decoration:none; }
+    .footer-list a:hover { color:var(--accent); }
+    .footer-bottom { padding-top:18px; display:flex; flex-direction:column; gap:8px; font-size:0.8rem; color:#6b7280; }
+  </style>
+</head>
+<body>
+  <div class="disclosure-bar" role="note">
+    <strong>Affiliate Disclosure:</strong> As an Amazon Associate, AutoMatrix earns from qualifying purchases at zero extra cost to you. <a href="/affiliate-disclosure/">Learn more</a>.
+  </div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/">AutoMatrix <span style="color:#f59e0b;">.godedi</span></a>
+      <nav class="nav-links">
+        <a href="/">Vehicle Fitment</a>
+        <a href="/methodology/">BCI & Fitment Standards</a>
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main><slot /></main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title">AutoMatrix .godedi</div>
+          <p style="margin:0;">Deterministic vehicle maintenance fitment matrix for North American cars, trucks, and SUVs—covering BCI battery groups, wiper blade lengths, and cabin/engine air filters.</p>
+        </div>
+        <div>
+          <div class="footer-title">Fitment Guides</div>
+          <ul class="footer-list">
+            <li><a href="/">All Vehicle Models</a></li>
+            <li><a href="/methodology/">BCI Group & CCA Standards</a></li>
+            <li><a href="/about/">About Us</a></li>
+            <li><a href="/contact/">Contact & Corrections</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Compliance & Legal</div>
+          <ul class="footer-list">
+            <li><a href="/affiliate-disclosure/">Amazon Affiliate Disclosure</a></li>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div><strong>Amazon Associate Statement:</strong> As an Amazon Associate, AutoMatrix (auto.godedi.net) earns from qualifying purchases. Always verify trim-specific equipment before installation.</div>
+        <div>© {new Date().getFullYear()} AutoMatrix — A GoDedi Digital Reference Property.</div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

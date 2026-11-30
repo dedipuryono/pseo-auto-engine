@@ -1,0 +1,84 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import catalog from '../data/auto_catalog.json';
+const makes = [...new Set(catalog.map((c) => c.make))];
+---
+<BaseLayout
+  title="Car Battery Size, Wiper Blade & Filter Fitment Matrix (2026) | AutoMatrix"
+  description="Verify exact BCI battery group sizes, Cold Cranking Amps (CCA), wiper blade lengths, and cabin/engine air filter part numbers for North American vehicles."
+  canonical="https://auto.godedi.net/"
+>
+  <style>
+    .wrap { max-width:1060px; margin:0 auto; padding:32px 20px 20px; }
+    h1 { font-size:clamp(1.65rem,3vw,2.25rem); margin:0 0 10px; line-height:1.25; }
+    .sub { color:var(--muted); max-width:740px; margin:0 0 22px; }
+    .controls { display:flex; flex-direction:column; gap:12px; margin-bottom:24px; }
+    .search-box { width:100%; padding:14px 16px; border-radius:10px; border:1px solid var(--border); background:var(--card); color:var(--text); font-size:1rem; }
+    .search-box:focus { outline:1px solid var(--accent); border-color:var(--accent); }
+    .pills { display:flex; flex-wrap:wrap; gap:8px; }
+    .pill { background:var(--card); border:1px solid var(--border); color:var(--muted); padding:6px 14px; border-radius:999px; font-size:0.85rem; font-weight:600; cursor:pointer; }
+    .pill.active, .pill:hover { border-color:var(--accent); color:var(--accent); background:#0f172a; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:16px; }
+    .card { display:flex; flex-direction:column; justify-content:space-between; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:18px; text-decoration:none; color:inherit; transition:transform .12s,border-color .15s; }
+    .card:hover { border-color:var(--accent); transform:translateY(-2px); }
+    .badge { display:inline-block; font-size:0.75rem; padding:3px 9px; border-radius:6px; background:#1e293b; color:var(--accent); font-weight:600; margin-bottom:10px; width:fit-content; }
+    .title { font-size:1.08rem; font-weight:700; margin:0 0 6px; }
+    .meta { font-size:0.88rem; color:var(--muted); margin:0; }
+    .card-foot { margin-top:14px; padding-top:10px; border-top:1px solid #1e293b; display:flex; justify-content:space-between; align-items:center; font-size:0.84rem; }
+    .cca { color:var(--green); font-weight:600; }
+    .cue { color:var(--accent); font-weight:600; }
+  </style>
+
+  <div class="wrap">
+    <h1>Car Battery, Wiper & Filter Fitment Matrix</h1>
+    <p class="sub">Select your vehicle below to verify exact BCI battery group sizes, winter CCA ratings, wiper blade lengths, and cabin/engine air filter codes across {makes.join(', ')} models.</p>
+
+    <div class="controls">
+      <input id="q" class="search-box" type="search" placeholder="Search vehicle, year, or battery group (e.g., F-150, RAV4, CR-V, Group 48, H7, Silverado)..." />
+      <div class="pills" id="makeFilter">
+        <button class="pill active" type="button" data-make="all">All Vehicles ({catalog.length})</button>
+        {makes.map((m) => (
+          <button class="pill" type="button" data-make={m.toLowerCase()}>{m}</button>
+        ))}
+      </div>
+    </div>
+
+    <div class="grid">
+      {catalog.map((item) => (
+        <a class="card" href={`/${item.slug}/`} data-make={item.make.toLowerCase()} data-search={`${item.full_name} ${item.years} ${item.battery_group} ${item.cabin_filter}`.toLowerCase()}>
+          <div>
+            <span class="badge">{item.make} • {item.years}</span>
+            <div class="title">{item.full_name} ({item.years})</div>
+            <p class="meta">Battery: <strong>{item.battery_group}</strong> • Wipers: {item.wipers}</p>
+          </div>
+          <div class="card-foot">
+            <span class="cca">{item.cca}</span>
+            <span class="cue">Full Fitment →</span>
+          </div>
+        </a>
+      ))}
+    </div>
+  </div>
+
+  <script>
+    const input = document.getElementById('q');
+    const pills = Array.from(document.querySelectorAll('.pill'));
+    const cards = Array.from(document.querySelectorAll('.card'));
+    let activeMake = 'all';
+    function filter() {
+      const term = (input?.value || '').trim().toLowerCase();
+      cards.forEach((c) => {
+        const okMake = activeMake === 'all' || c.dataset.make === activeMake;
+        const okText = !term || c.dataset.search.includes(term);
+        c.style.display = okMake && okText ? 'flex' : 'none';
+      });
+    }
+    input?.addEventListener('input', filter);
+    pills.forEach((b) => b.addEventListener('click', () => {
+      pills.forEach((p) => p.classList.remove('active'));
+      b.classList.add('active');
+      activeMake = b.dataset.make || 'all';
+      filter();
+    }));
+  </script>
+</BaseLayout>
